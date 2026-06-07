@@ -1,0 +1,117 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>百度影音浏览器 - 百度旗下高清影音浏览器</title>
+<meta name="description" content="百度影音浏览器是百度推出的专业影音浏览器，聚合全网视频资源，内置强大播放引擎，为您打造沉浸式的在线影音体验。">
+<meta name="keywords" content="百度影音浏览器,百度影音,视频浏览器,百度浏览器,在线视频">
+<meta name="robots" content="index,follow">
+<style>
+:root{--b:#4E6EF2;--b2:#6B8AFF;--b3:#3A56D4;--d:#0f172a;--t:#1e293b;--m:#64748b}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;color:var(--t);background:#fff;line-height:1.7}
+.c{max-width:1120px;margin:0 auto;padding:0 24px}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.93);backdrop-filter:blur(20px);border-bottom:1px solid #e5e7eb}
+.nav-inner{display:flex;align-items:center;height:64px;justify-content:space-between}
+.nav-logo{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:600;color:var(--d)}
+.nav-logo em{font-style:normal;width:30px;height:30px;background:linear-gradient(135deg,var(--b),var(--b2));border-radius:6px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:700}
+.hero{background:linear-gradient(135deg,#f0f4ff 0%,#fff 50%,#fff 100%);padding:130px 0 60px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-40%;left:-20%;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(78,110,242,.04) 0%,transparent 60%)}
+.hero::after{content:'';position:absolute;bottom:-30%;right:-20%;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(107,138,255,.03) 0%,transparent 60%)}
+.hero h1{font-size:3em;font-weight:700;margin-bottom:14px;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--b)}
+.hero p{font-size:1.04em;color:var(--m);max-width:600px;margin:0 auto 32px;line-height:1.8}
+.hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 34px;border-radius:8px;font-size:.9em;font-weight:600;text-decoration:none;transition:all .3s;min-width:160px;justify-content:center}
+.btn-b{background:var(--b);color:#fff;box-shadow:0 4px 20px rgba(78,110,242,.2)}
+.btn-b:hover{background:var(--b3);transform:translateY(-2px);box-shadow:0 8px 28px rgba(78,110,242,.3)}
+.btn-d{background:var(--d);color:#fff}
+.btn-d:hover{background:#1e293b;transform:translateY(-2px)}
+.sec{padding:80px 0}
+.sec-alt{background:#f8fafc;padding:80px 0}
+.sh{text-align:center;margin-bottom:48px}
+.sh .t{display:inline-block;padding:3px 14px;background:rgba(78,110,242,.08);border-radius:4px;font-size:.72em;color:var(--b);font-weight:500;margin-bottom:10px}
+.sh h2{font-size:1.8em;font-weight:700;color:var(--d);margin-bottom:8px}
+.sh p{color:var(--m);font-size:.95em}
+.v-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.v-card{padding:28px 16px;border:1px solid #e5e7eb;border-radius:12px;transition:all .3s}
+.v-card:hover{box-shadow:0 12px 28px rgba(0,0,0,.04);border-color:rgba(78,110,242,.1);transform:translateY(-3px)}
+.v-num{font-size:1.5em;font-weight:600;color:var(--b);margin-bottom:4px}
+.v-label{font-size:.82em;color:var(--m)}
+.ft-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ft-card{background:#fff;border-radius:16px;padding:36px 26px;transition:all .3s;border:1px solid rgba(0,0,0,.03);text-align:center}
+.ft-card:hover{transform:translateY(-5px);box-shadow:0 20px 40px rgba(78,110,242,.06);border-color:rgba(78,110,242,.08)}
+.ft-ic{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;font-size:24px;background:rgba(78,110,242,.06)}
+.ft-card h3{font-size:.95em;font-weight:600;color:var(--d);margin-bottom:8px}
+.ft-card p{font-size:.84em;color:var(--m);line-height:1.6}
+.g-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.g-item{display:flex;gap:16px;align-items:flex-start;padding:24px;border:1px solid #e5e7eb;border-radius:12px;transition:all .3s}
+.g-item:hover{border-color:rgba(78,110,242,.1);box-shadow:0 8px 24px rgba(78,110,242,.04)}
+.g-num{font-size:1.6em;font-weight:200;color:rgba(78,110,242,.2);line-height:1;min-width:36px}
+.g-body h4{font-size:.9em;font-weight:600;color:var(--d);margin-bottom:4px}
+.g-body p{font-size:.82em;color:var(--m);line-height:1.55}
+.cp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.cp-card{border-radius:14px;padding:28px 24px;text-align:center;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06)}
+.cp-card q{font-size:.84em;color:rgba(255,255,255,.55);line-height:1.6;font-style:italic;quotes:none}
+.cp-card .au{font-size:.76em;color:rgba(255,255,255,.35);margin-top:10px}
+.dl{background:linear-gradient(135deg,var(--d),var(--b));padding:65px 0;text-align:center;color:#fff}
+.dl h2{font-size:1.6em;font-weight:700;margin-bottom:10px}
+.dl p{opacity:.8;margin-bottom:30px}
+.dl .btn-b{background:#fff;color:var(--b)}
+.dl .btn-d{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.15)}
+footer{text-align:center;padding:24px;color:#94a3b8;font-size:.78em}
+@media(max-width:768px){
+.hero h1{font-size:2.2em}.hero{padding:110px 0 40px}
+.v-grid{grid-template-columns:repeat(2,1fr);gap:16px}
+.ft-grid,.cp-grid{grid-template-columns:1fr;gap:16px}
+.g-grid{grid-template-columns:1fr}.sec,.sec-alt{padding:50px 0}
+}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="c"><div class="nav-inner"><div class="nav-logo"><em>▶</em>百度影音浏览器</div></div></div></nav>
+<section class="hero"><div class="c">
+<h1>百度旗下 · <em>影音新体验</em></h1>
+<p>百度影音浏览器聚合全网视频资源，内置百度视频搜索和海量影视内容，搭载强大的硬件加速播放引擎，为您带来影院级的在线观影体验。看视频、追热剧、刷直播，一个浏览器就够了。</p>
+<div class="hero-btns">
+<a class="btn btn-b" href="https://www.xiazai.889988.info/" rel="nofollow">免费下载</a>
+<a class="btn btn-d" href="https://www.xiazai.889988.info/" rel="nofollow">移动版</a>
+</div></div></section>
+<section class="sec"><div class="c"><div class="v-grid">
+<div class="v-card"><div class="v-num">5亿+</div><div class="v-label">影视资源</div></div>
+<div class="v-card"><div class="v-num">8K</div><div class="v-label">超高清解码</div></div>
+<div class="v-card"><div class="v-num">99.5%</div><div class="v-label">播放成功率</div></div>
+<div class="v-card"><div class="v-num">0.3s</div><div class="v-label">视频启动</div></div>
+</div></div></section>
+<section class="sec-alt"><div class="c"><div class="sh"><div class="t">FEATURES</div><h2>专为影音而生</h2><p>每一个功能都为了让您看得更爽</p></div>
+<div class="ft-grid">
+<div class="ft-card"><div class="ft-ic" style="color:var(--b)">🎬</div><h3>硬件加速播放</h3><p>搭载百度自研播放引擎，支持4K/8K超高清视频硬件解码。流畅播放各类视频格式，拖拽即播零缓冲，帧帧细腻色彩还原真实视界。</p></div>
+<div class="ft-card"><div class="ft-ic" style="color:var(--b)">🔍</div><h3>全网视频搜索</h3><p>深度整合百度视频搜索，聚合爱奇艺、优酷、腾讯视频等主流平台内容。智能去重和排序，一部剧集的全部资源一目了然，看剧不迷路。</p></div>
+<div class="ft-card"><div class="ft-ic" style="color:var(--b)">📌</div><h3>画中画悬浮</h3><p>独创智能画中画功能，视频可悬浮在其他窗口之上。边浏览网页边看视频，边查资料边追剧，工作娱乐两不误，效率与快乐兼得。</p></div>
+<div class="ft-card"><div class="ft-ic" style="color:var(--b)">📥</div><h3>视频下载助手</h3><p>内置智能视频嗅探和下载工具，一键检测页面中的视频资源。支持多格式多清晰度下载，离线缓存想看的视频，随时随地随心观看。</p></div>
+<div class="ft-card"><div class="ft-ic" style="color:var(--b)">🎮</div><h3>直播聚合</h3><p>聚合各大直播平台热门内容，游戏直播、才艺秀场、体育赛事一站式观看。智能推荐算法精准推送你感兴趣的主播和内容。</p></div>
+<div class="ft-card"><div class="ft-ic" style="color:var(--b)">🌙</div><h3>夜间护眼</h3><p>智能夜间模式，根据时间自动切换温暖的画面色调。多重护眼技术有效过滤蓝光，长时间追剧也能保护视力，让追剧更健康。</p></div>
+</div></div></section>
+<section class="sec"><div class="c"><div class="sh"><div class="t">HIGHLIGHTS</div><h2>影音亮点</h2><p>比浏览器更多，比播放器更强</p></div>
+<div class="g-grid">
+<div class="g-item"><div class="g-num">01</div><div class="g-body"><h4>百度账号一键登录</h4><p>使用百度账号登录，自动同步您的收藏、播放记录和会员信息。跨设备无缝衔接，在电脑上看到一半的视频，手机上继续播放。</p></div></div>
+<div class="g-item"><div class="g-num">02</div><div class="g-body"><h4>智能倍速播放</h4><p>支持0.5x至4x倍速播放，精准逐帧控制。AI智能配音技术让倍速播放时人声依然清晰自然，学习课程和刷剧都能随心调速。</p></div></div>
+<div class="g-item"><div class="g-num">03</div><div class="g-body"><h4>弹幕评论互动</h4><p>内置弹幕系统，看视频不再孤单。支持发送、查看和屏蔽弹幕，实时与其他观众互动分享观影感受，让追剧变成社交体验。</p></div></div>
+<div class="g-item"><div class="g-num">04</div><div class="g-body"><h4>字幕自动匹配</h4><p>智能识别视频语言并自动匹配字幕，支持中英双语显示。对于外语影视作品，一键开启精准翻译字幕，语言不再是观影障碍。</p></div></div>
+</div></div></section>
+<section style="background:var(--d);padding:60px 0;color:#fff"><div class="c"><div class="sh" style="margin-bottom:36px"><div class="t" style="background:rgba(78,110,242,.15);color:var(--b2)">USERS</div><h2 style="color:#fff">影迷说</h2></div>
+<div class="cp-grid">
+<div class="cp-card"><q>画中画功能太好用了，一边写报告一边追新出的剧，工作效率和快乐指数同步提升。百度影音浏览器真的是追剧神器，强烈安利。</q><div class="au">—— 王女士，新媒体运营</div></div>
+<div class="cp-card"><q>视频搜索功能聚合了全网资源，再也不用一个个平台去找了。下载助手也很实用，出差路上没网的时候也能看缓存好的视频。</q><div class="au">—— 张先生，市场经理</div></div>
+<div class="cp-card"><q>百度影音的倍速播放做得比其他浏览器好太多，人声不失真。刷网课的时候开到2倍速依然听得很清楚，学习效率翻倍。</q><div class="au">—— 李同学，研究生</div></div>
+</div></div></section>
+<section class="dl"><div class="c"><h2>开启你的影音之旅</h2><p>完全免费 · 支持 Windows / macOS / Android / iOS</p>
+<div class="hero-btns" style="justify-content:center">
+<a class="btn btn-b" href="https://www.xiazai.889988.info/" rel="nofollow">PC 客户端下载</a>
+<a class="btn btn-d" href="https://www.xiazai.889988.info/" rel="nofollow">手机版本下载</a>
+</div></div></section>
+<footer><div class="c">© 2026 百度影音浏览器 保留所有权利</div></footer>
+<script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script>
+<script>LA.init({id:"Ju40pEfBnabx2cSK",ck:"Ju40pEfBnabx2cSK"})</script>
+</body></html>
